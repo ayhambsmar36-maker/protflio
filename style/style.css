@@ -462,3 +462,78 @@
     
    
 }
+/*************************************************/
+/* الهواتف الصغيرة */
+@media (max-width: 576px) {
+  .nav {
+    flex-direction: column;
+    padding: 1rem;
+  }
+  .nav-list {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .section-hero {
+    flex-direction: column;
+    padding: 2rem;
+    height: auto;
+  }
+  .section-hero img {
+    width: 12rem;
+    margin: 1rem auto;
+  }
+  .section-hero .container {
+    margin-left: 0;
+    width: 100%;
+  }
+  .section-about,
+  .section-skills,
+  .section-services,
+  .section-jobs,
+  .section-education {
+    margin: 2rem 1rem;
+    border-radius: 1rem;
+  }
+  .section-skills .container-skills,
+  .section-services .container-services,
+  .section-jobs .container,
+  .section-education .container {
+    flex-direction: column;
+  }
+}
+
+/* الأجهزة المتوسطة (تابلت) */
+@media (min-width: 577px) and (max-width: 992px) {
+  .nav-list {
+    gap: 1rem;
+    font-size: 1rem;
+  }
+  .section-hero {
+    flex-direction: column;
+    padding: 3rem;
+    height: auto;
+  }
+  .section-hero img {
+    width: 15rem;
+  }
+  .section-skills .container-skills,
+  .section-services .container-services,
+  .section-jobs .container,
+  .section-education .container {
+    flex-direction: column;
+  }
+}
+
+/* الشاشات الكبيرة (كمبيوتر) */
+@media (min-width: 993px) {
+  .section-hero {
+    flex-direction: row;
+    height: 90vh;
+  }
+  .section-skills .container-skills,
+  .section-services .container-services,
+  .section-jobs .container,
+  .section-education .container {
+    flex-direction: row;
+  }
+}
